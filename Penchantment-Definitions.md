@@ -25,4 +25,6 @@ Penchantment definitions are placed with the same identifier in the `penchant/de
 
 The number of uses required to level up an enchantment to the next level is calculated by dividing the equipment's max durability by 100, clamping that value between 1 and 8, and then multiplying it by the `progress_cost_factor` for the next level.
 
-```clamp(floor(max_durability / 100), 1, 8) * progress_cost_factor(next_level)```
+```
+clamp(floor(max_durability / 100), 1, 8) * progress_cost_factor(next_level)
+```
