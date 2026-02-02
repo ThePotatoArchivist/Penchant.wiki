@@ -1,4 +1,4 @@
-Penchant uses a flag system for configuration through datapacks. A flag is simply a registry object that becomes "enabled" if it is in the `#penchant:enabled` tag.
+Penchant uses a flag system to enable & disable certain features through datapacks. A flag is simply a registry object that becomes "enabled" if it is in the `#penchant:enabled` tag.
 
 ## List of flags
 
