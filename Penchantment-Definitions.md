@@ -21,6 +21,8 @@ Penchantment definitions are placed with the same identifier in the `penchant/de
 }
 ```
 
+If an enchantment does not have a matching penchantment definition, it will use the fallbacks described above.
+
 ## Levelup Requirement
 
 The number of uses required to level up an enchantment to the next level is calculated by dividing the equipment's max durability by 100, clamping that value between 1 and 8, and then multiplying it by the `progress_cost_factor` for the next level.
