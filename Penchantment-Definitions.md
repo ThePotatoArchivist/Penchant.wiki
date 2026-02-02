@@ -21,7 +21,7 @@ Penchantment definitions are placed with the same identifier in the `penchant/de
 }
 ```
 
-If an enchantment does not have a matching penchantment definition, it will use the fallbacks described above.
+If an enchantment does not have a matching penchantment definition, it will use the fallbacks described above using values from the regular enchantment definition.
 
 ## Levelup Requirement
 
