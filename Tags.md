@@ -9,7 +9,7 @@ Enchantments in this tag ignore Penchant's leveling system. Books can be combine
 Enchantments in this tag are prevented from appearing in the world under normal circumstances. Used by the *Durability Rework* module to remove Mending.
 
 
-## Module: Table Rework
+## Module: Loot Rework
 
 The *Loot Rework* module organizes all vanilla enchantments into three tags. To add compatibility for the loot rework, put your enchantment into one of the three tags (or none, if it is a Unique enchantment). The tags do nothing if the module is not enabled.
 
