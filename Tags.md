@@ -32,3 +32,9 @@ Considered treasure enchantment, added to random loot
 ### `#penchant:disenchanter`
 
 When the *Table Rework* module is enabled, placing a block in this tag within an enchanting table's valid bookshelf range will allow disenchanting items at that table
+
+## Items
+
+### `penchant:max_level_enchantments`
+
+Items in this tag will always be enchanted to max level. Items without an action that typically reduces durability are intended to be added to this tag, since they cannot level up currently.
