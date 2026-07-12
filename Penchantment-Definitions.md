@@ -25,6 +25,4 @@ If an enchantment does not have a matching penchantment definition, it will use 
 
 ## Levelup Requirement
 
-The number of uses required to level up an enchantment to the next level is calculated by dividing the equipment's max durability by 100, clamping that value between 1 and 8, and then multiplying it by the `progress_cost_factor` for the next level.
-
-$`\text{clamp}\left(\left\lfloor\frac{\text{max\_durability}}{100}\right\rfloor, 1, 8\right) \cdot \text{progress\_cost\_factor}\left(\text{next\_level}\right)`$
+The number of uses required to level up an enchantment to the next level is calculated by multiplying the item's progress cost factor by the enchantment's `progress_cost_factor` for the next level.
