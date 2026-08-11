@@ -8,16 +8,21 @@ Enchantments in this tag ignore Penchant's leveling system. Books can be combine
 
 Enchantments in this tag are prevented from appearing in the world under normal circumstances. Used by the *Durability Rework* module to remove Mending.
 
+### `#penchant:on_random_loot_books`
+
+Replaces `#minecraft:on_random_loot` for books only, if the `penchant:replace_book_loot_tag` flag is enabled.
+
+### `minecraft:in_enchanting_table`
+
+The Table Rework module uses this vanilla tag to decide which enchantments are available in the enchanting table by default
 
 ## Module: Loot Rework
 
-The *Loot Rework* module organizes all vanilla enchantments into three tags. To add compatibility for the loot rework, put your enchantment into one of the three tags (or none, if it is a Unique enchantment). The tags do nothing if the module is not enabled.
+The *Loot Rework* module organizes all vanilla enchantments into three tags. To add compatibility for the loot rework, put your enchantment into one of the five tags. The tags do nothing if the module is not enabled.
 
 ### `#penchant:common`
 
-Removed from villager trading
-
-Expected to appear in the enchanting table by default
+In the enchanting table by default, added to all types of random equipment, removed from villager trading and random loot books
 
 ### `#penchant:uncommon`
 
@@ -25,13 +30,25 @@ Removed from the enchanting table by default, added to villager trading & random
 
 ### `#penchant:rare`
 
-Considered treasure enchantment, added to random loot
+Considered treasure enchantment, added to random loot, removed from villager trading
+
+### `#penchant:unique`
+
+Removed from villager trading and random loot
+
+### `#minecraft:curse`
+
+Removed from villager trading and random loot
 
 ## Blocks
 
 ### `#penchant:disenchanter`
 
 When the *Table Rework* module is enabled, placing a block in this tag within an enchanting table's valid bookshelf range will allow disenchanting items at that table
+
+### `#minecraft:enchantment_power_provider`
+
+When the *Table Rework* module is enabled, blocks in this vanilla tag will be checked as enchantment-containing bookshelves
 
 ## Items
 
