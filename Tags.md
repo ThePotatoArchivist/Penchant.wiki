@@ -10,7 +10,7 @@ Enchantments in this tag are prevented from appearing in the world under normal 
 
 ### `#penchant:on_random_loot_books`
 
-Replaces `#minecraft:on_random_loot` for books only, if the `penchant:replace_book_loot_tag` flag is enabled.
+Replaces `#minecraft:on_random_loot` in loot functions for enchanted books only, if the `penchant:replace_book_loot_tag` flag is enabled.
 
 ### `minecraft:in_enchanting_table`
 
