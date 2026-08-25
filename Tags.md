@@ -38,7 +38,7 @@ Removed from villager trading and random loot
 
 ### `#minecraft:curse`
 
-Removed from villager trading and random loot
+Removed from villager trading and random loot books
 
 ## Blocks
 
