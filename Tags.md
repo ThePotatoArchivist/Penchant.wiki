@@ -18,7 +18,7 @@ The Table Rework module uses this vanilla tag to decide which enchantments are a
 
 ## Module: Loot Rework
 
-The *Loot Rework* module organizes all vanilla enchantments into three tags. To add compatibility for the loot rework, put your enchantment into one of the five tags. The tags do nothing if the module is not enabled.
+The *Loot Rework* module organizes all vanilla enchantments into three tags. To add compatibility for the loot rework, put your enchantment into one of the five tags. The tags do nothing if the module is not enabled (except `#minecraft:curse` since it's a vanilla tag).
 
 ### `#penchant:common`
 
@@ -30,7 +30,7 @@ Removed from the enchanting table by default, added to villager trading & random
 
 ### `#penchant:rare`
 
-Considered treasure enchantment, added to random loot, removed from villager trading
+Considered treasure enchantment, added to random loot books, removed from villager trading and random loot equipment
 
 ### `#penchant:unique`
 
