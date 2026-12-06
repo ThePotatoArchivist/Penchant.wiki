@@ -14,7 +14,7 @@ Penchantment definitions are placed with the same identifier in the `penchant/de
 {
   "progress_cost_factor": {
     "base": 75,
-    "per_level": 25
+    "per_level_above_first": 25
   },
   "experience_cost": 4,
   "book_requirement": 20
